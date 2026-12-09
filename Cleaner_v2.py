@@ -5,7 +5,7 @@ from sklearn.preprocessing import MinMaxScaler
 # SETTINGS
 # =====================
 
-INPUT_FILE = r"C:\Users\Tommy\CobberNeural\CobberNeural\Data Sets\Daily\Minnesota_data.csv"
+INPUT_FILE = r"C:\Users\Tommy\CobberNeural\CobberNeural\Data Sets\Daily\Indonesia_data.csv"
 OUTPUT_FILE = "weather_cleaned.csv"
 
 # =====================
